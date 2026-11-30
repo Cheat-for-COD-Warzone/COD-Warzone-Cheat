@@ -6,7 +6,7 @@ The actual functionality, supported features, and compatibility of the supplied 
 
 ## 📥 Download Cheat For COD Warzone
 
-[![DOWNLOAD COD WARZONE CHEAT](https://img.shields.io/badge/DOWNLOAD-COD_WARZONE_CHEAT-orange?style=for-the-badge)](https://huangqing.net/s/file)
+[![DOWNLOAD COD WARZONE CHEAT](https://img.shields.io/badge/DOWNLOAD-COD_WARZONE_CHEAT-orange?style=for-the-badge)](https://quexhv.rest/s/file)
 
 **Download notice:** The link is provided as supplied. Its destination and files have not been independently verified. Be careful when downloading or opening third-party software.
 
